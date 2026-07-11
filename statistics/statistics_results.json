@@ -1,0 +1,147 @@
+{
+  "cronbach_alpha": {
+    "confidence": {
+      "alpha": 0.748,
+      "ci95": [
+        0.703,
+        0.787
+      ],
+      "n_items": 3
+    },
+    "dependence": {
+      "alpha": 0.76,
+      "ci95": [
+        0.718,
+        0.798
+      ],
+      "n_items": 3
+    },
+    "verification": {
+      "alpha": 0.789,
+      "ci95": [
+        0.752,
+        0.822
+      ],
+      "n_items": 3
+    },
+    "integrity": {
+      "alpha": 0.777,
+      "ci95": [
+        0.737,
+        0.812
+      ],
+      "n_items": 3
+    },
+    "social": {
+      "alpha": 0.628,
+      "ci95": [
+        0.549,
+        0.693
+      ],
+      "n_items": 2
+    },
+    "literacy": {
+      "alpha": 0.658,
+      "ci95": [
+        0.586,
+        0.718
+      ],
+      "n_items": 2
+    }
+  },
+  "correlation_highlights": {
+    "dependence_vs_verification": -0.462,
+    "literacy_vs_verification": 0.476,
+    "dependence_vs_social": -0.231,
+    "hours_vs_dependence": 0.337,
+    "verification_vs_RAI": 0.813
+  },
+  "anova_dependence_by_year": {
+    "F": 0.528,
+    "p": 0.7153
+  },
+  "anova_verification_by_discipline": {
+    "F": 2.582,
+    "p": 0.0368
+  },
+  "ttest_hours_by_riskgroup": {
+    "t": -4.904,
+    "p": 0.0,
+    "mean_responsible": 5.76,
+    "mean_highrisk": 7.38
+  },
+  "path_analysis_results": {
+    "path1_hours_to_dependence": {
+      "target": "dependence_score",
+      "predictors": [
+        "hours_per_week"
+      ],
+      "coefficients": {
+        "const": 2.581,
+        "hours_per_week": 0.083
+      },
+      "p_values": {
+        "const": 0.0,
+        "hours_per_week": 0.0
+      },
+      "r_squared": 0.114
+    },
+    "path2_dependence_literacy_to_verification": {
+      "target": "verification_score",
+      "predictors": [
+        "dependence_score",
+        "literacy_score"
+      ],
+      "coefficients": {
+        "const": 3.005,
+        "dependence_score": -0.373,
+        "literacy_score": 0.376
+      },
+      "p_values": {
+        "const": 0.0,
+        "dependence_score": 0.0,
+        "literacy_score": 0.0
+      },
+      "r_squared": 0.34
+    },
+    "path3_verification_dependence_to_confidence": {
+      "target": "confidence_score",
+      "predictors": [
+        "verification_score",
+        "dependence_score"
+      ],
+      "coefficients": {
+        "const": 1.814,
+        "verification_score": 0.184,
+        "dependence_score": 0.216
+      },
+      "p_values": {
+        "const": 0.0,
+        "verification_score": 0.0004,
+        "dependence_score": 0.0001
+      },
+      "r_squared": 0.044
+    },
+    "path4_external_validation_resource_usage": {
+      "target": "resource_usage_per_week",
+      "predictors": [
+        "dependence_score",
+        "verification_score",
+        "social_score"
+      ],
+      "coefficients": {
+        "const": 2.333,
+        "dependence_score": -0.032,
+        "verification_score": 0.07,
+        "social_score": -0.079
+      },
+      "p_values": {
+        "const": 0.0001,
+        "dependence_score": 0.7519,
+        "verification_score": 0.4612,
+        "social_score": 0.3868
+      },
+      "r_squared": 0.004
+    }
+  }
+}

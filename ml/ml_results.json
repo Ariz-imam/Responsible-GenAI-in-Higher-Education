@@ -1,0 +1,76 @@
+{
+  "clustering": {
+    "silhouette_by_k": {
+      "2": 0.166,
+      "3": 0.146,
+      "4": 0.146,
+      "5": 0.141,
+      "6": 0.143
+    },
+    "chosen_k": 2,
+    "chosen_silhouette": 0.166,
+    "cluster_sizes": {
+      "0": 199,
+      "1": 221
+    }
+  },
+  "cluster_profiles": {
+    "0": {
+      "hours_per_week": 4.69,
+      "n_tools_used": 1.66,
+      "n_tasks": 3.04,
+      "confidence_score": 2.9,
+      "dependence_score": 2.5,
+      "verification_score": 3.5
+    },
+    "1": {
+      "hours_per_week": 7.95,
+      "n_tools_used": 1.64,
+      "n_tasks": 2.86,
+      "confidence_score": 3.16,
+      "dependence_score": 3.66,
+      "verification_score": 2.51
+    }
+  },
+  "classification": {
+    "logistic_regression": {
+      "test_accuracy": 0.61,
+      "precision": 0.637,
+      "recall": 0.81,
+      "f1": 0.713,
+      "roc_auc": 0.678,
+      "confusion_matrix": [
+        [
+          13,
+          29
+        ],
+        [
+          12,
+          51
+        ]
+      ],
+      "cv_5fold_accuracy_mean": 0.631,
+      "cv_5fold_accuracy_std": 0.044
+    },
+    "random_forest": {
+      "test_accuracy": 0.571,
+      "precision": 0.6,
+      "recall": 0.857,
+      "f1": 0.706,
+      "roc_auc": 0.619,
+      "confusion_matrix": [
+        [
+          6,
+          36
+        ],
+        [
+          9,
+          54
+        ]
+      ],
+      "cv_5fold_accuracy_mean": 0.602,
+      "cv_5fold_accuracy_std": 0.046
+    }
+  },
+  "classification_feature_note": "Features exclude dependence/verification/integrity/literacy scores and the RAI itself to avoid label leakage, since the label is derived from those constructs. Only behavioural (hours, tools, tasks, resource use), confidence, social score, and demographic features are used as predictors."
+}

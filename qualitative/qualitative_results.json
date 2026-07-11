@@ -1,0 +1,151 @@
+{
+  "benefits_topics": {
+    "field": "D1_benefits",
+    "n_topics": 4,
+    "topics": [
+      {
+        "topic_id": 0,
+        "top_terms": [
+          "writing suggesting",
+          "suggesting clearer",
+          "suggesting",
+          "improves",
+          "improves writing",
+          "clearer",
+          "clearer phrasing",
+          "phrasing"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "top_terms": [
+          "tutor",
+          "tutor available",
+          "deadlines",
+          "2am",
+          "2am deadlines",
+          "available",
+          "having tutor",
+          "having"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "top_terms": [
+          "waiting office",
+          "waiting",
+          "unstuck quickly",
+          "unstuck",
+          "use",
+          "use unstuck",
+          "office hours",
+          "office"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "top_terms": [
+          "helps",
+          "understand difficult",
+          "simpler",
+          "terms",
+          "simpler terms",
+          "difficult",
+          "concepts explaining",
+          "concepts"
+        ]
+      }
+    ],
+    "topic_prevalence": {
+      "0": 79,
+      "1": 52,
+      "2": 51,
+      "3": 238
+    }
+  },
+  "concerns_topics": {
+    "field": "D2_concerns",
+    "n_topics": 4,
+    "topics": [
+      {
+        "topic_id": 0,
+        "top_terms": [
+          "won",
+          "won access",
+          "concerned relying",
+          "concerned",
+          "access",
+          "exams won",
+          "relying",
+          "relying exams"
+        ]
+      },
+      {
+        "topic_id": 1,
+        "top_terms": [
+          "worry",
+          "thinking",
+          "thinking things",
+          "worry dependent",
+          "dependent thinking",
+          "things",
+          "dependent",
+          "weaker"
+        ]
+      },
+      {
+        "topic_id": 2,
+        "top_terms": [
+          "fully",
+          "fully trust",
+          "don fully",
+          "specialised",
+          "specialised topics",
+          "topics",
+          "trust",
+          "trust accuracy"
+        ]
+      },
+      {
+        "topic_id": 3,
+        "top_terms": [
+          "hard tell",
+          "tell use",
+          "tell",
+          "hard",
+          "use",
+          "wrong answers",
+          "didn catch",
+          "wrong"
+        ]
+      }
+    ],
+    "topic_prevalence": {
+      "0": 68,
+      "1": 103,
+      "2": 59,
+      "3": 190
+    }
+  },
+  "concern_topic_vs_responsible_label": {
+    "High-risk": {
+      "0": 0.353,
+      "1": 0.35,
+      "2": 0.373,
+      "3": 0.447
+    },
+    "Responsible": {
+      "0": 0.647,
+      "1": 0.65,
+      "2": 0.627,
+      "3": 0.553
+    }
+  },
+  "manual_theme_distribution_D1": {
+    "time-saving/efficiency": 158,
+    "confidence/tutoring": 100,
+    "writing-support": 73,
+    "conceptual-understanding": 47,
+    "other": 42
+  }
+}

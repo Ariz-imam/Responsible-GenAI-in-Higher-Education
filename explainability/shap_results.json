@@ -1,0 +1,15 @@
+{
+  "top_10_features": {
+    "hours_per_week": 0.0647,
+    "social_score": 0.024,
+    "resource_usage_per_week": 0.0236,
+    "n_tools_used": 0.0158,
+    "n_tasks": 0.0141,
+    "confidence_score": 0.0136,
+    "year_of_study_3rd Year": 0.0101,
+    "discipline_Social Sciences": 0.0098,
+    "year_of_study_Postgraduate": 0.0087,
+    "year_of_study_2nd Year": 0.0087
+  },
+  "interpretation_note": "SHAP values computed on the Random Forest classifier trained on behavioural/demographic features only (dependence, verification, integrity, literacy, and RAI excluded to prevent leakage, since the label is derived from them). Values represent each feature's average contribution magnitude to pushing a prediction toward 'Responsible' vs 'High-risk'."
+}
